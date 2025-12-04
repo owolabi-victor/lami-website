@@ -1,0 +1,4 @@
+/* This file can be used if you need to import Tailwind directives separately */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
